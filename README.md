@@ -1,10 +1,10 @@
-# Positive One-Word Domains (~5,540,000)
+# Positive One-Word Domains (~5,760,000)
 
 **Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_positive_oneword_domains&utm_content=top_home).
 
 1,000 real positive one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/positive) holds ~5,540,000 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/positive) holds ~5,760,000 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
 
 Live page: [unique.domains/domains/positive](https://unique.domains/domains/positive?utm_source=github&utm_medium=referral&utm_campaign=repo_positive_oneword_domains&utm_content=top_page)
 
@@ -43,13 +43,13 @@ The first 20 rows of the file, in the file's order.
 | potatoes.my          | premium   | $91.96         | $91.96        | medium         | low    | 8      |
 | carers.hamburg       | available | $69.98         | $73.98        | medium         | low    | 6      |
 | refresher.press      | available | $62.20         | $62.20        | high           | low    | 9      |
+| wiseness.flights     | available | $58.99         | $58.99        | high           | low    | 8      |
 | yingyang.delivery    | available | $5.03          | $58           | high           | low    | 8      |
 | laserwire.online     | available | $1.96          | $28.84        | high           | low    | 9      |
 | recommender.help     | available | $2.99          | $26.97        | high           | low    | 11     |
 | categorise.directory | available | $8.99          | $32.99        | high           | low    | 10     |
 | unparalleled.forsale | available | $16.99         | $36.99        | high           | low    | 12     |
 | veganify.life        | available | $3             | —             | high           | low    | 8      |
-| alleviate.organic    | available | $17            | —             | high           | low    | 9      |
 
 ## What is in the data
 
@@ -68,7 +68,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the ~5,540,000 names in the live list today.
+- The files hold 1,000 rows of the ~5,760,000 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 - The live count marked with a tilde is estimated from a 2 percent page sample of the catalog and rounded to three significant digits; it moves between nights. The rows in the files are real rows.
