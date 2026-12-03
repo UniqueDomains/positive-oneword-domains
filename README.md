@@ -1,10 +1,10 @@
-# Positive One-Word Domains (~5,760,000)
+# Positive One-Word Domains (~5,640,000)
 
 **Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_positive_oneword_domains&utm_content=top_home).
 
 1,000 real positive one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/positive) holds ~5,760,000 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/positive) holds ~5,640,000 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
 
 Live page: [unique.domains/domains/positive](https://unique.domains/domains/positive?utm_source=github&utm_medium=referral&utm_campaign=repo_positive_oneword_domains&utm_content=top_page)
 
@@ -37,7 +37,7 @@ The first 20 rows of the file, in the file's order.
 | manhood.nexus        | available | $14            | —             | high           | low    | 7      |
 | impactful.care       | available | $20            | —             | high           | low    | 9      |
 | souffle.win          | available | $4.48          | $5.55         | high           | low    | 7      |
-| befit.win            | premium   | $448           | $53.92        | high           | low    | 5      |
+| befit.win            | premium   | $362.45        | $51.95        | high           | low    | 5      |
 | cookware.organic     | available | $66.20         | $66.20        | high           | low    | 8      |
 | impresario.tax       | available | $7.96          | $54.02        | high           | low    | 10     |
 | potatoes.my          | premium   | $91.96         | $91.96        | medium         | low    | 8      |
@@ -68,7 +68,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the ~5,760,000 names in the live list today.
+- The files hold 1,000 rows of the ~5,640,000 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 - The live count marked with a tilde is estimated from a 2 percent page sample of the catalog and rounded to three significant digits; it moves between nights. The rows in the files are real rows.
