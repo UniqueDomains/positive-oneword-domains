@@ -1,10 +1,10 @@
-# Positive One-Word Domains (~5,710,000)
+# Positive One-Word Domains (~5,820,000)
 
 **Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_positive_oneword_domains&utm_content=top_home).
 
 1,000 real positive one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/positive) holds ~5,710,000 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/positive) holds ~5,820,000 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
 
 Live page: [unique.domains/domains/positive](https://unique.domains/domains/positive?utm_source=github&utm_medium=referral&utm_campaign=repo_positive_oneword_domains&utm_content=top_page)
 
@@ -22,34 +22,34 @@ df = pd.read_csv("https://raw.githubusercontent.com/UniqueDomains/positive-onewo
 print(df.head())
 ```
 
-Also on Kaggle, with every list: [One-Word Domains: Brandable, Short and More](https://www.kaggle.com/datasets/uniquedomains/one-word-domain-lists).
+Also on <a href="https://www.kaggle.com/datasets/uniquedomains/one-word-domain-lists"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-20BEFF?logo=kaggle&logoColor=white"></a> <a href="https://huggingface.co/datasets/UniqueDomains/oneword-domain-lists"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black"></a>
 
 ## Sample rows
 
-The first 20 rows of the file, in the file's order.
+The first 20 names of the file in alphabetical order.
 
-| domain               | status    | purchase_price | renewal_price | attractiveness | demand | length |
-| -------------------- | --------- | -------------- | ------------- | -------------- | ------ | ------ |
-| boldness.farm        | available | $30.20         | $30.20        | high           | low    | 8      |
-| headmaster.clothing  | available | $32.99         | $32.99        | high           | low    | 10     |
-| ripen.click          | premium   | $72.65         | $103.70       | high           | low    | 5      |
-| fandango.im          | available | $4.18          | $6.73         | high           | low    | 8      |
-| manhood.nexus        | available | $14            | —             | high           | low    | 7      |
-| impactful.care       | available | $20            | —             | high           | low    | 9      |
-| souffle.win          | available | $4.48          | $5.55         | high           | low    | 7      |
-| befit.win            | premium   | $362.45        | $51.95        | high           | low    | 5      |
-| cookware.organic     | available | $66.20         | $66.20        | high           | low    | 8      |
-| impresario.tax       | available | $7.96          | $54.02        | high           | low    | 10     |
-| potatoes.my          | premium   | $91.96         | $91.96        | medium         | low    | 8      |
-| carers.hamburg       | available | $69.98         | $73.98        | medium         | low    | 6      |
-| refresher.press      | available | $62.20         | $62.20        | high           | low    | 9      |
-| wiseness.flights     | available | $58.99         | $58.99        | high           | low    | 8      |
-| yingyang.delivery    | available | $5.03          | $58           | high           | low    | 8      |
-| laserwire.online     | available | $1.96          | $28.84        | high           | low    | 9      |
-| recommender.help     | available | $2.99          | $26.97        | high           | low    | 11     |
-| categorise.directory | available | $8.99          | $32.99        | high           | low    | 10     |
-| unparalleled.forsale | available | $16.99         | $36.99        | high           | low    | 12     |
-| veganify.life        | available | $3             | —             | high           | low    | 8      |
+| domain            | status    | purchase_price | renewal_price | demand | length |
+| ----------------- | --------- | -------------- | ------------- | ------ | ------ |
+| academia.hiv      | available | $184.86        | $184.86       | low    | 8      |
+| accurate.gg       | resell    | —              | —             | low    | 8      |
+| advertise.talk    | premium   | $153.60        | $153.60       | low    | 9      |
+| advisors.organic  | available | $66.20         | $66.20        | low    | 8      |
+| aerobic.new       | available | $412.20        | $412.20       | low    | 7      |
+| affluent.express  | available | $12.49         | $39.99        | low    | 8      |
+| afrobeat.how      | available | $20.84         | $20.84        | low    | 8      |
+| afterimage.chat   | available | $5.98          | $58.98        | low    | 10     |
+| ageless.surgery   | available | $43.67         | $43.67        | low    | 7      |
+| agile.pics        | premium   | $2,600         | $2,600        | medium | 5      |
+| agreed.viajes     | available | $35.18         | $35.18        | low    | 6      |
+| agroecology.cam   | available | $8.99          | $17.49        | low    | 11     |
+| airborne.exchange | available | $5.38          | $31.25        | low    | 8      |
+| aircar.cruises    | available | $43.20         | $43.20        | low    | 6      |
+| airline.vacations | premium   | $854           | $854          | low    | 7      |
+| airport.camp      | available | $54.20         | $54.20        | medium | 7      |
+| airtight.fast     | premium   | $53.92         | $53.92        | low    | 8      |
+| alhaji.global     | available | $44.50         | —             | low    | 6      |
+| alleviate.organic | available | $17            | —             | low    | 9      |
+| allies.express    | available | $11.50         | $31.25        | medium | 6      |
 
 ## What is in the data
 
@@ -68,7 +68,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the ~5,710,000 names in the live list today.
+- The files hold 1,000 rows of the ~5,820,000 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 - The live count marked with a tilde is estimated from a 2 percent page sample of the catalog and rounded to three significant digits; it moves between nights. The rows in the files are real rows.
