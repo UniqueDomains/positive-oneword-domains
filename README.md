@@ -47,7 +47,7 @@ The first 20 names of the file in alphabetical order.
 | airborne.exchange | available | $5.38          | $31.25        | low    | 8      |
 | aircar.cruises    | available | $43.20         | $43.20        | low    | 6      |
 | airline.vacations | premium   | $854           | $854          | low    | 7      |
-| airport.camp      | available | $54.20         | $54.20        | medium | 7      |
+| airport.camp      | available | $62.99         | $62.99        | medium | 7      |
 | airtight.fast     | premium   | $53.92         | $53.92        | low    | 8      |
 | alhaji.global     | available | $44.50         | —             | low    | 6      |
 
