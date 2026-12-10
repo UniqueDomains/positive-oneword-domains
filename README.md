@@ -1,10 +1,10 @@
-# Positive One-Word Domains (~5,970,000)
+# Positive One-Word Domains (~6,050,000)
 
 **Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_positive_oneword_domains&utm_content=top_home).
 
 1,000 real positive one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/positive) holds ~5,970,000 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/positive) holds ~6,050,000 names today; the file is a sample of it, in the list's own neutral order, not a ranking.
 
 Live page: [unique.domains/domains/positive](https://unique.domains/domains/positive?utm_source=github&utm_medium=referral&utm_campaign=repo_positive_oneword_domains&utm_content=top_page)
 
@@ -32,6 +32,7 @@ The first 20 names of the file in alphabetical order.
 | ----------------- | --------- | -------------- | ------------- | ------ | ------ |
 | academia.hiv      | available | $184.86        | $184.86       | low    | 8      |
 | accurate.gg       | resell    | —              | —             | low    | 8      |
+| advantages.xyz    | resell    | —              | —             | low    | 10     |
 | advertise.talk    | premium   | $153.60        | $153.60       | low    | 9      |
 | advisors.organic  | available | $66.20         | $66.20        | low    | 8      |
 | aerobic.new       | available | $412.20        | $412.20       | low    | 7      |
@@ -49,7 +50,6 @@ The first 20 names of the file in alphabetical order.
 | airline.vacations | premium   | $854           | $854          | low    | 7      |
 | airport.camp      | available | $62.99         | $62.99        | medium | 7      |
 | airtight.fast     | premium   | $53.92         | $53.92        | low    | 8      |
-| alhaji.global     | available | $44.50         | —             | low    | 6      |
 
 ## What is in the data
 
@@ -68,7 +68,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the ~5,970,000 names in the live list today.
+- The files hold 1,000 rows of the ~6,050,000 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 - The live count marked with a tilde is estimated from a 2 percent page sample of the catalog and rounded to three significant digits; it moves between nights. The rows in the files are real rows.
