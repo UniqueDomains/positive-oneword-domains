@@ -1,10 +1,10 @@
-# Positive One-Word Domains (~6,320,000)
+# Positive One-Word Domains (~6,400,000)
 
 **Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_positive_oneword_domains&utm_content=top_home).
 
 1,000 real positive one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/positive) holds ~6,320,000 names; the file is a sample of it, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. [The list behind this file](https://unique.domains/domains/positive) holds ~6,400,000 names; the file is a sample of it, in the list's own neutral order, not a ranking.
 
 Live page: [unique.domains/domains/positive](https://unique.domains/domains/positive?utm_source=github&utm_medium=referral&utm_campaign=repo_positive_oneword_domains&utm_content=top_page)
 
@@ -30,7 +30,7 @@ The first 20 names of the file in alphabetical order.
 
 | domain                 | status    | purchase_price | renewal_price | demand | length |
 | ---------------------- | --------- | -------------- | ------------- | ------ | ------ |
-| academia.hiv           | available | $184.86        | $184.86       | low    | 8      |
+| academia.hiv           | available | $191.75        | $191.75       | medium | 8      |
 | accurate.gg            | resell    | —              | —             | medium | 8      |
 | advantages.xyz         | resell    | —              | —             | low    | 10     |
 | advertise.talk         | premium   | $153.60        | $153.60       | low    | 9      |
@@ -68,7 +68,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the ~6,320,000 names in the live list.
+- The files hold 1,000 rows of the ~6,400,000 names in the live list.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 - The live count marked with a tilde is estimated from a 2 percent page sample of the catalog and rounded to three significant digits; it moves between nights. The rows in the files are real rows.
